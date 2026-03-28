@@ -1,0 +1,14 @@
+<div class="berry-flavor">
+  <h2>Berry Flavor</h2>
+  <input type="text" #flavorName placeholder="Nombre o ID del sabor" />
+  <button (click)="getFlavor(flavorName.value)">Buscar</button>
+  <div *ngIf="error" class="error">{{ error }}</div>
+  <div *ngIf="flavor">
+    <h3>{{ flavor.name | titlecase }}</h3>
+    <ul>
+      <li *ngFor="let berry of flavor.berries">
+        {{ berry.berry.name }} (Potency: {{ berry.potency }})
+      </li>
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,15 @@
+.berry-flavor {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 1rem auto;
+  background: #f0f8ff;
+}
+.berry-flavor h2 {
+  color: #0277bd;
+}
+.berry-flavor .error {
+  color: #b71c1c;
+  margin-top: 0.5rem;
+}

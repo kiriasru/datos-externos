@@ -1,0 +1,14 @@
+<div class="berry-firmness">
+  <h2>Berry Firmness</h2>
+  <input type="text" #firmnessName placeholder="Nombre o ID de la firmeza" />
+  <button (click)="getFirmness(firmnessName.value)">Buscar</button>
+  <div *ngIf="error" class="error">{{ error }}</div>
+  <div *ngIf="firmness">
+    <h3>{{ firmness.name | titlecase }}</h3>
+    <ul>
+      <li *ngFor="let berry of firmness.berries">
+        {{ berry.name }}
+      </li>
+    </ul>
+  </div>
+</div>
